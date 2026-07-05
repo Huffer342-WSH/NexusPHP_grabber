@@ -1,0 +1,24 @@
+[project]
+name = "nexusphp-grabber"
+version = "0.1.0"
+description = "Grab torrent metadata from NexusPHP"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "lxml>=6.1.1",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+nexusphp-grabber = "nexusphp_grabber.main:main"
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
